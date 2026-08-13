@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact JP Holidays | Book Your Dream Holiday</title>
+  <meta name="description" content="Contact JP Holidays – South India's premier travel agency. Call, WhatsApp, or fill our enquiry form to plan your perfect holiday today.">
+  <link rel="icon" href="https://img.icons8.com/color/96/airplane-take-off.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=5.0">
+  <style>
+    .page-banner { background: linear-gradient(135deg, #1A0A0C 0%, #C8102E 60%, #8B0000 100%); padding: 110px 0 60px; text-align: center; position: relative; overflow: hidden; }
+    .page-banner::before { content: ''; position: absolute; inset: 0; background: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1920&q=30') center/cover no-repeat; opacity: 0.12; }
+    .page-banner h1 { font-size: 3rem; color: #fff; position: relative; font-family: 'Playfair Display', serif; margin-bottom: 12px; }
+    .page-banner h1 span { color: #FFD6DC; }
+    .breadcrumb { display: flex; align-items: center; justify-content: center; gap: 8px; color: rgba(255,255,255,0.7); font-size: 0.88rem; position: relative; }
+    .breadcrumb a { color: rgba(255,255,255,0.85); }
+    .breadcrumb i { font-size: 0.7rem; }
+
+    .contact-page { padding: 80px 0 100px; background: #FDF5F6; }
+    .contact-layout { display: grid; grid-template-columns: 1fr 1.5fr; gap: 50px; align-items: start; }
+    @media (max-width: 900px) { .contact-layout { grid-template-columns: 1fr; } }
+
+    /* Info Side */
+    .contact-info-panel { display: flex; flex-direction: column; gap: 24px; }
+    .contact-info-panel h2 { font-family: 'Playfair Display', serif; font-size: 2rem; color: #1A0A0C; margin-bottom: 8px; }
+    .contact-info-panel h2 span { color: #C8102E; }
+    .contact-info-panel > p { color: #7A7A7A; font-size: 0.95rem; line-height: 1.75; margin-bottom: 10px; }
+    .contact-info-card { display: flex; align-items: flex-start; gap: 16px; background: #fff; border-radius: 14px; padding: 20px 22px; box-shadow: 0 2px 12px rgba(200,16,46,0.06); transition: transform 0.25s; }
+    .contact-info-card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(200,16,46,0.12); }
+    .contact-info-icon { width: 50px; height: 50px; background: rgba(200,16,46,0.08); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .contact-info-icon i { font-size: 1.2rem; color: #C8102E; }
+    .contact-info-text h4 { font-family: 'Playfair Display', serif; font-size: 1rem; color: #1A0A0C; margin-bottom: 4px; }
+    .contact-info-text p, .contact-info-text a { font-size: 0.88rem; color: #7A7A7A; line-height: 1.6; }
+    .contact-info-text a:hover { color: #C8102E; }
+
+    /* Social row */
+    .contact-socials { display: flex; gap: 12px; flex-wrap: wrap; }
+    .social-btn { display: flex; align-items: center; gap: 8px; padding: 9px 20px; border-radius: 50px; font-size: 0.82rem; font-weight: 600; transition: all 0.25s; border: 1.5px solid #e0d0d2; background: #fff; color: #4A4A4A; }
+    .social-btn:hover { background: #C8102E; color: #fff; border-color: #C8102E; }
+    .social-btn i { font-size: 1rem; }
+
+    /* Form panel */
+    .contact-form-panel { background: #fff; border-radius: 20px; padding: 40px; box-shadow: 0 4px 30px rgba(200,16,46,0.08); }
+    .contact-form-panel h3 { font-family: 'Playfair Display', serif; font-size: 1.7rem; color: #1A0A0C; margin-bottom: 6px; }
+    .contact-form-panel > p { color: #7A7A7A; font-size: 0.9rem; margin-bottom: 28px; }
+    .cf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    @media (max-width: 600px) { .cf-grid { grid-template-columns: 1fr; } }
+    .cf-group { display: flex; flex-direction: column; gap: 6px; }
+    .cf-group.full { grid-column: 1 / -1; }
+    .cf-group label { font-size: 0.82rem; font-weight: 600; color: #1A0A0C; font-family: 'Montserrat', sans-serif; }
+    .cf-group input, .cf-group select, .cf-group textarea {
+      border: 1.5px solid #e8dde0; border-radius: 10px; padding: 12px 16px;
+      font-family: 'Poppins', sans-serif; font-size: 0.88rem; color: #1A0A0C;
+      background: #FAFAFA; outline: none; transition: border-color 0.25s, box-shadow 0.25s;
+      width: 100%;
+    }
+    .cf-group input:focus, .cf-group select:focus, .cf-group textarea:focus {
+      border-color: #C8102E; box-shadow: 0 0 0 3px rgba(200,16,46,0.1);
+    }
+    .cf-group textarea { resize: vertical; min-height: 120px; }
+    .cf-submit { margin-top: 8px; width: 100%; justify-content: center; font-size: 0.9rem; padding: 16px; }
+    .form-success { display: none; text-align: center; padding: 30px; background: rgba(200,16,46,0.05); border-radius: 12px; border: 1px solid rgba(200,16,46,0.2); margin-top: 16px; }
+    .form-success i { font-size: 2.5rem; color: #C8102E; display: block; margin-bottom: 12px; }
+    .form-success h4 { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: #1A0A0C; margin-bottom: 6px; }
+    .form-success p { color: #7A7A7A; font-size: 0.9rem; }
+
+    /* Map placeholder */
+    .map-section { padding: 0 0 80px; background: #FDF5F6; }
+    .map-wrap { border-radius: 20px; overflow: hidden; height: 340px; box-shadow: 0 4px 30px rgba(200,16,46,0.1); background: linear-gradient(135deg, #f0e8ea 0%, #fdf5f6 100%); display: flex; align-items: center; justify-content: center; }
+    .map-placeholder { text-align: center; color: #7A7A7A; }
+    .map-placeholder i { font-size: 3.5rem; color: #C8102E; margin-bottom: 16px; display: block; }
+    .map-placeholder h3 { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: #1A0A0C; margin-bottom: 8px; }
+    .map-placeholder p { font-size: 0.9rem; }
+    .map-placeholder a { color: #C8102E; font-weight: 600; }
+  </style>
+</head>
+<body>
+
+  <header id="header">
+    <div class="top-bar">
+      <div class="container">
+        <div class="top-bar-left">
+          <a href="tel:+917200669293"><i class="fa-solid fa-phone"></i> +91 72006 69293</a>
+          <a href="mailto:jpholidaysofficial@gmail.com"><i class="fa-solid fa-envelope"></i> jpholidaysofficial@gmail.com</a>
+          <span><i class="fa-solid fa-clock"></i> Mon – Sat: 9:00 AM – 8:00 PM</span>
+        </div>
+        <div class="top-bar-right">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="header-nav-wrapper">
+      <div class="container">
+        <div class="header-main">
+          <a href="index.html" class="brand-logo"><img src="logo.png" alt="JP Holidays" class="site-logo-img"></a>
+          <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="packages.html">Featured Packages</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="world-escapes.html">World Escapes</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+          </nav>
+          <div class="header-cta">
+            <div class="header-phone"><i class="fa-solid fa-headset"></i></div>
+            <button type="button" class="btn btn-primary open-enquiry-btn" data-place="Custom / Other Destination">Enquire Now</button>
+            <button class="mobile-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Contact <span>Us</span></h1>
+      <div class="breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i><span>Contact</span></div>
+    </div>
+  </section>
+
+  <section class="contact-page">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Left Info Panel -->
+        <div class="contact-info-panel">
+          <div>
+            <h2>Let's Plan Your <span>Perfect Trip</span></h2>
+            <p>Our expert travel consultants are here to help you plan every detail of your dream holiday. Reach us through any of the channels below.</p>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-info-text">
+              <h4>Visit Our Office</h4>
+              <p>NO.1/1/BF/A-12, Kodambakkam High Road (A) MGR Salai,<br>Nungambakkam, Chennai – 600006,<br>Tamil Nadu, India</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-info-text">
+              <h4>Call or WhatsApp</h4>
+              <a href="tel:+917200669293">+91 72006 69293</a>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-info-text">
+              <h4>Email Us</h4>
+              <a href="mailto:jpholidaysofficial@gmail.com">jpholidaysofficial@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
+            <div class="contact-info-text">
+              <h4>Office Hours</h4>
+              <p>Monday – Saturday: 9:00 AM – 8:00 PM<br>Sunday: 10:00 AM – 4:00 PM</p>
+            </div>
+          </div>
+
+          <div>
+            <p style="font-weight:600;margin-bottom:12px;color:#1A0A0C;font-size:0.9rem;">Follow Us</p>
+            <div class="contact-socials">
+              <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+              <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i> Instagram</a>
+              <a href="#" class="social-btn"><i class="fa-brands fa-youtube"></i> YouTube</a>
+              <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Form Panel -->
+        <div class="contact-form-panel">
+          <h3>Send Us a Message</h3>
+          <p>Fill in your details and we'll get back to you within 24 hours with the best holiday options tailored for you.</p>
+          <form id="contactForm" onsubmit="handleContactSubmit(event)">
+            <div class="cf-grid">
+              <div class="cf-group">
+                <label for="cf-name">Full Name *</label>
+                <input type="text" id="cf-name" placeholder="Your full name" required>
+              </div>
+              <div class="cf-group">
+                <label for="cf-phone">Phone / WhatsApp *</label>
+                <input type="tel" id="cf-phone" placeholder="+91 72006 69293" required>
+              </div>
+              <div class="cf-group">
+                <label for="cf-email">Email Address *</label>
+                <input type="email" id="cf-email" placeholder="you@example.com" required>
+              </div>
+              <div class="cf-group">
+                <label for="cf-dest">Interested In</label>
+                <select id="cf-dest">
+                  <option value="">Select a destination...</option>
+                  <option>Chennai – Singapore Cruise</option>
+                  <option>Europe 5-Country Grand Tour</option>
+                  <option>Bali Escape</option>
+                  <option>Kenya Safari</option>
+                  <option>Vietnam Honeymoon</option>
+                  <option>Maldives Resort</option>
+                  <option>Switzerland Alpine Tour</option>
+                  <option>Custom Holiday Package</option>
+                </select>
+              </div>
+              <div class="cf-group">
+                <label for="cf-adults">No. of Travelers</label>
+                <input type="number" id="cf-adults" min="1" placeholder="e.g. 4">
+              </div>
+              <div class="cf-group">
+                <label for="cf-date">Travel Date</label>
+                <input type="date" id="cf-date">
+              </div>
+              <div class="cf-group full">
+                <label for="cf-msg">Message / Special Requirements</label>
+                <textarea id="cf-msg" placeholder="Tell us about your dream holiday, budget, or any special requests..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary cf-submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i>
+            <h4>Message Sent Successfully!</h4>
+            <p>Thank you for reaching out. Our travel expert will contact you within 24 hours with a personalized holiday plan.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section">
+    <div class="container">
+      <div class="map-wrap">
+        <div class="map-placeholder">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <h3>JP Holidays, Nungambakkam, Chennai</h3>
+          <p>NO.1/1/BF/A-12, Kodambakkam High Road (A) MGR Salai, Nungambakkam, Chennai – 600006<br>
+          <a href="https://maps.google.com" target="_blank">Open in Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-about">
+          <a href="index.html" class="brand-logo" style="display:inline-block;margin-bottom:20px;"><img src="logo.png" alt="JP Holidays" class="site-logo-img footer-logo"></a>
+          <p>JP Holidays Private Limited – South India's premier travel management company.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="packages.html">Featured Packages</a></li>
+            <li><a href="destinations.html">Top Destinations</a></li>
+            <li><a href="world-escapes.html">World Escapes</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Top Packages</h4>
+          <ul>
+            <li><a href="packages.html">Chennai–Singapore Cruise</a></li>
+            <li><a href="packages.html">Europe 5-Country Tour</a></li>
+            <li><a href="world-escapes.html">Bali Escape</a></li>
+            <li><a href="world-escapes.html">Kenya Safari</a></li>
+            <li><a href="world-escapes.html">Vietnam Honeymoon</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><i class="fa-solid fa-location-dot"></i><span>NO.1/1/BF/A-12, Kodambakkam High Road (A) MGR Salai, Nungambakkam, Chennai – 600006</span></li>
+            <li><i class="fa-solid fa-phone"></i><span>+91 72006 69293</span></li>
+            <li><i class="fa-solid fa-envelope"></i><span>jpholidaysofficial@gmail.com</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 <strong>JP Holidays Private Limited</strong>. All Rights Reserved.</div>
+        <div><a href="#">Privacy Policy</a> &bull; <a href="#">Terms & Conditions</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+  <script>
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      document.getElementById('contactForm').style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
